@@ -7,3 +7,12 @@
 #home-title-box > div.p-2 {
     background-color: transparent !important;
 }
+
+/* Use EB Garamond for the home page title and Inter for its tagline. */
+#home-title-box h1 {
+    font-family: "EB Garamond", Georgia, serif;
+}
+
+#home-title-box p {
+    font-family: "Inter", sans-serif;
+}
