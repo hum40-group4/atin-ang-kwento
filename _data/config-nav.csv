@@ -1,7 +1,11 @@
 display_name,stub,dropdown_parent
 Home,/
 Browse,/browse.html
-Subjects,/subjects.html
-Timeline,/timeline.html
+Tatak Pinoy Collections,
+Film,/film.html,Tatak Pinoy Collections
+Theater,/theater.html,Tatak Pinoy Collections
+Literature,/literature.html,Tatak Pinoy Collections
+Folk Tales,/folktales.html,Tatak Pinoy Collections
+Komiks,/komiks.html,Tatak Pinoy Collections
 Data,/data.html
 About,/about.html
