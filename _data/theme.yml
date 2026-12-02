@@ -6,46 +6,42 @@
 ##########
 # HOME PAGE
 #
-# featured image is used in home page banner and in meta markup to represent the collection
-# use either an objectid (from an item in this collect), a relative location of an image in this repo (ex. /assets/img/feature.jpg), or a full url to an image elsewhere
 featured-image: objects/download (2).jpg
-# optional: add extra padding around collection title for a larger image feature.
-home-title-y-padding: 10em # Default is 8em
-# optional: change position of background image, center, top, bottom
-home-banner-image-position: # Default is center
+home-title-y-padding: 10em
+home-banner-image-position:
 
 ##########
 # ITEM PAGE
 #
-# see _data/metadata-config.csv to define the metadata fields that will display.
-browse-buttons: true # true/false, adds previous/next arrows to item pages
+browse-buttons: true
 
 ##########
 # SUBJECTS PAGE
 #
-subjects-fields: subject;creator # set the field to be featured in the cloud (if left blank, none will be displayed)
-subjects-min: 1 # min size for subject cloud, too many terms = slow load time!
-subjects-stopwords: # boxers;boxing;boxer # set of subjects separated by ;, e.g. boxers;boxing
+subjects-fields: subject;creator
+subjects-min: 1
+subjects-stopwords:
 
 ##########
 # LOCATIONS PAGE
 #
-locations-fields: location # set the field to be featured in the cloud
-locations-min: 1 # min size for subject cloud, too many terms = slow load time!
-locations-stopwords: # boxers;boxing;boxer # set of locations separated by ; that will be removed from display
+# Location fields are omitted from this collection.
+locations-fields:
+locations-min: 1
+locations-stopwords:
 
 ##########
 # MAP PAGE
 #
-# see _data/map-config.csv to define the map display options
-auto-center-map: true
-latitude: 46.727485
-longitude: -117.014185
+# Map fields are omitted from this collection.
+auto-center-map: false
+latitude:
+longitude:
 zoom-level: 5
 map-base: Esri_WorldStreetMap
-map-search: true
+map-search: false
 map-search-fuzziness: 0.35
-map-cluster: true
+map-cluster: false
 map-cluster-radius: 25
 
 ##########
@@ -57,15 +53,15 @@ year-nav-increment: 5
 ##########
 # DATA
 #
-metadata-export-fields: "title,creator,date,description,subject,location,latitude,longitude,source,identifier,type,format,language,rights,rightsstatement"
+metadata-export-fields: "title,creator,date,description,subject,identifier,type,format,language,rights,rightsstatement"
 metadata-facets-fields: "subject,creator,format"
 
 ##########
 # COMPOUND OBJECTS
 #
-map-child-objects: true
- timeline-child-objects: true
- data-child-objects: false
+map-child-objects: false
+timeline-child-objects: true
+data-child-objects: false
 carousel-child-objects: false
 browse-child-objects: false
 search-child-objects: true
@@ -73,12 +69,8 @@ search-child-objects: true
 ##########
 # ADVANCED OPTIONS
 #
-
-# NAVBAR COLORS
 navbar-color: navbar-dark
 navbar-background: bg-dark
-
-# BOOTSWATCH THEMES
 bootswatch:
 
 # THEME FONTS
@@ -87,17 +79,3 @@ text-color: "#191919"
 link-color: "#0d6efd"
 base-font-family: "Inter", Arial, sans-serif
 font-cdn: '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">'
-
-# THEME ICONS
-# icons:
-#   icon-image: image
-#   icon-audio: soundwave
-#   icon-video: film
-#   icon-pdf: file-pdf
-#   icon-record: file-text
-#   icon-compound-object: collection
-#   icon-multiple: postcard
-#   icon-default: file-earmark
-#   icon-back-to-top: arrow-up-square
-#   arrow-left: arrow-left
-#   arrow-right: arrow-right

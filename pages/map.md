@@ -1,7 +1,8 @@
 ---
 title: Map
-layout: map
+layout: page
+noindex: true
 permalink: /map.html
-# see _data/config-map.csv for display options
-# do not add content to this file
 ---
+
+<p class="text-muted">The map view is not available for this collection.</p>
